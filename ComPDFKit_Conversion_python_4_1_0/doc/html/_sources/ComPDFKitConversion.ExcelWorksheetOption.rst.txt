@@ -1,0 +1,7 @@
+ComPDFKitConversion.ExcelWorksheetOption
+========================================
+
+.. autoclass:: ComPDFKitConversion.ExcelWorksheetOption
+   :members:
+   :undoc-members:
+   :show-inheritance:

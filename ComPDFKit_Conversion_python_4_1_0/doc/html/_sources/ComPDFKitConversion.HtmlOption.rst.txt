@@ -1,0 +1,7 @@
+ComPDFKitConversion.HtmlOption
+==================================
+
+.. autoclass:: ComPDFKitConversion.HtmlOption
+   :members:
+   :undoc-members:
+   :show-inheritance:

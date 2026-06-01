@@ -1,0 +1,7 @@
+ComPDFKitConversion.ImageType
+==================================
+
+.. autoclass:: ComPDFKitConversion.ImageType
+   :members:
+   :undoc-members:
+   :show-inheritance:

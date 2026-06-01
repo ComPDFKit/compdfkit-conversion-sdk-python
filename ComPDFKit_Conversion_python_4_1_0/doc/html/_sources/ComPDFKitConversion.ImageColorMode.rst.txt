@@ -1,0 +1,7 @@
+ComPDFKitConversion.ImageColorMode
+==================================
+
+.. autoclass:: ComPDFKitConversion.ImageColorMode
+   :members:
+   :undoc-members:
+   :show-inheritance:

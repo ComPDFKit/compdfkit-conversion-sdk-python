@@ -1,0 +1,7 @@
+ComPDFKitConversion.PageLayoutMode
+==================================
+
+.. autoclass:: ComPDFKitConversion.PageLayoutMode
+   :members:
+   :undoc-members:
+   :show-inheritance:
