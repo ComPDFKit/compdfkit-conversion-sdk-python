@@ -1,0 +1,7 @@
+ComPDFKitConversion.CPDFConversion
+==================================
+
+.. autoclass:: ComPDFKitConversion.CPDFConversion
+   :members:
+   :undoc-members:
+   :show-inheritance:

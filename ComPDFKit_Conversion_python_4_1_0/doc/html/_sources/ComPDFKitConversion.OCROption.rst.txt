@@ -1,0 +1,7 @@
+ComPDFKitConversion.OCROption
+==================================
+
+.. autoclass:: ComPDFKitConversion.OCROption
+   :members:
+   :undoc-members:
+   :show-inheritance:

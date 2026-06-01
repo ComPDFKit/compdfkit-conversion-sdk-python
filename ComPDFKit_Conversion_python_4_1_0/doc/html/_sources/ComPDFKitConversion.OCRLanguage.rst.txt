@@ -1,0 +1,7 @@
+ComPDFKitConversion.OCRLanguage
+==================================
+
+.. autoclass:: ComPDFKitConversion.OCRLanguage
+   :members:
+   :undoc-members:
+   :show-inheritance:
