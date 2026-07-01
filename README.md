@@ -2,7 +2,7 @@
 
 As part of the KDAN ecosystem, ComPDF Conversion SDK enables your Python applications to convert PDF files into editable Office documents, images, HTML, and more — with a simple Python API. Perfect for data processing pipelines, automation scripts, and web services that need to extract and transform PDF content while preserving layout, tables, and formatting.
 
-> If you find this library helpful, please consider giving us a ⭐ **Star** on GitHub! Have feedback or questions? Join the conversation in our [Discussions](https://github.com/orgs/ComPDFKit/discussions).
+> If you find this library helpful, please consider giving us a ⭐ **Star** on GitHub! Have feedback or questions? Join the conversation in our [Discussions](https://github.com/ComPDFKit/compdfkit-conversion-sdk-python/discussions).
 
 **Supported Features**
 
